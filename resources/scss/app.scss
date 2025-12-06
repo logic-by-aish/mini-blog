@@ -1,0 +1,86 @@
+// Bootstrap 5
+@import "bootstrap/scss/bootstrap";
+
+// Custom styles
+body {
+    background-color: #f8f9fa;
+}
+
+// Admin sidebar styles
+.admin-sidebar {
+    min-height: 100vh;
+    background-color: #212529;
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    margin: 0.25rem 0;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.admin-sidebar .nav-link i {
+    width: 20px;
+    margin-right: 10px;
+}
+
+// Main content area
+.admin-content {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+// Blog cards
+.blog-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.blog-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+// Category badge
+.category-badge {
+    font-size: 0.75rem;
+}
+
+// Tag badges
+.tag-badge {
+    font-size: 0.7rem;
+    margin-right: 0.25rem;
+}
+
+// Load more button
+.load-more-container {
+    padding: 2rem 0;
+}
+
+// Form validation styles
+.is-invalid + .invalid-feedback {
+    display: block;
+}
+
+// Livewire loading states
+[wire\:loading] {
+    opacity: 0.5;
+}
+
+// Image preview
+.image-preview {
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 0.375rem;
+}
